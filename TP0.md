@@ -8,16 +8,16 @@ O TP0 é composto por 4 tarefas, sendo:
 Baixe o conteúdo de [Tarefa 0](https://github.com/fabioengel/sisdis/blob/master/TP%200/Tarefa%200.zip) e execute no terminal: "make -f makefile" e "./tempo <numero de nodos>". 
 * Tarefa 1: Cada nodo sem-falha testa o seguinte no anel.
 
-Link para [Tarefa 1](https://github.com/fabioengel/sisdis/blob/master/TP%200/Tarefa%201/01tempo.c.txt). Link para log de exemplo.
+Link para [Tarefa 1](https://github.com/fabioengel/sisdis/blob/master/TP%200/Tarefa%201/01tempo.c.txt). Link para [log de exemplo](http://htmlpreview.github.io/?https://github.com/fabioengel/sisdis/blob/master/TP%200/Tarefa%201/tarefa1.html).
 
 * Tarefa 2: Cada nodo sem falha executa testes sequencialmente até encontrar outro modo sem-falha.
 
-Link para Tarefa 2. Link para log de exemplo.
+Link para [Tarefa 2](https://github.com/fabioengel/sisdis/blob/master/TP%200/Tarefa%202/02tempo.c.txt). Link para [log de exemplo](http://htmlpreview.github.io/?https://github.com/fabioengel/sisdis/blob/master/TP%200/Tarefa%202/tarefa2.html).
 
 * Tarefa 3: Cada nodo mantém localmente o vetor state e atualiza seus valores ao testar o nodo (só atualizada entrada corresponde ao nodo em que testou).
 
-Link para Tarefa 3. Link para log de exemplo.
+Link para [Tarefa 3](https://github.com/fabioengel/sisdis/blob/master/TP%200/Tarefa%203/03tempo.c.txt). Link para [log de exemplo](http://htmlpreview.github.io/?https://github.com/fabioengel/sisdis/blob/master/TP%200/Tarefa%203/tarefa3.html).
 
 * Tarefa 4: Cada nodo sem falha ao testar outro nodo sem falha obtém informações sobre aqueles nodos que não testou.
 
-Link para Tarefa 4. Link para log de exemplo.
+Link para [Tarefa 4](https://github.com/fabioengel/sisdis/blob/master/TP%200/Tarefa%204/04tempo.c.txt). Link para [log de exemplo](http://htmlpreview.github.io/?https://github.com/fabioengel/sisdis/blob/master/TP%200/Tarefa%204/tarefa4.html).
