@@ -9,7 +9,9 @@ No VCube cada nodo mantém um vetor denominado timestamp que armazena os estados
 
 O VCube utiliza uma estratégia de testes que emprega a organização dos nodos do sistema em tamanhos progressivos de clusters. Isto faz com que um nodo seja testado por um único nodo de cada cluster. Além disto, é garantido que o número de testes executados é logarítmico em seu pior caso.
 
+O algoritmo VCube, retirado de [1], é apresentado a seguir.
 
+![Algoritmo VCube retirado de [1].](https://github.com/fabioengel/sisdis/blob/master/TP%200/vcube.png)
 # Referências
 [1] E. P. Duarte, L. C. E. Bona and V. K. Ruoso, "VCube: A Provably Scalable Distributed Diagnosis Algorithm," 2014 5th Workshop on Latest Advances in Scalable Algorithms for Large-Scale Systems, New Orleans, LA, 2014, pp. 17-22. doi: 10.1109/ScalA.2014.14.
 
