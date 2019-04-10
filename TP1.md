@@ -12,6 +12,12 @@ O VCube utiliza uma estratégia de testes que emprega a organização dos nodos 
 O algoritmo VCube, retirado de [1], é apresentado a seguir.
 
 ![Algoritmo VCube retirado de [1].](https://github.com/fabioengel/sisdis/blob/master/TP%200/vcube.png)
+
+## Execução
+A seguir são demonstradas algumas execuções do algoritmo VCube em diferentes situação. Para todas as situações assume-me que:
+1. Todos os nodos são iniciados sem falhas;
+2. ...
+
 # Referências
 [1] E. P. Duarte, L. C. E. Bona and V. K. Ruoso, "VCube: A Provably Scalable Distributed Diagnosis Algorithm," 2014 5th Workshop on Latest Advances in Scalable Algorithms for Large-Scale Systems, New Orleans, LA, 2014, pp. 17-22. doi: 10.1109/ScalA.2014.14.
 
