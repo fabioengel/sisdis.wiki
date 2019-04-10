@@ -18,6 +18,9 @@ A seguir são demonstradas algumas execuções do algoritmo VCube em diferentes 
 1. Todos os nodos são iniciados sem falhas;
 2. Utiliza-se o número de 8 nodos a fim de tornar o registro (log) facilmente legível. Um número maior (base 2) pode ser utilizado, entretanto, a quantidade de informações exibidas pelo log pode atrapalhar a análise.
 
+### Latência
+Nesta execução busca-se verificar a latência do algoritmo VCube. A Latência indica o número de rodadas de testes necessárias para que todos os nodos sem-falha tenham informação sobre um evento que ocorreu no sistema.
+
 # Referências
 [1] E. P. Duarte, L. C. E. Bona and V. K. Ruoso, "VCube: A Provably Scalable Distributed Diagnosis Algorithm," 2014 5th Workshop on Latest Advances in Scalable Algorithms for Large-Scale Systems, New Orleans, LA, 2014, pp. 17-22. doi: 10.1109/ScalA.2014.14.
 
