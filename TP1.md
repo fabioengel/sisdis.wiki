@@ -16,7 +16,7 @@ O algoritmo VCube, retirado de [1], é apresentado a seguir.
 ## Execução
 A seguir são demonstradas algumas execuções do algoritmo VCube em diferentes situação. Para todas as situações assume-me que:
 1. Todos os nodos são iniciados sem falhas;
-2. Utiliza-se o número de 8 nodos a fim de tornar o registro (log) facilmente legível. Um número maior (base 2) pode ser utilizado, entretanto, a quantidade de informações exibidas pelo log pode atrapalhar a análise.
+2. Um evento só ocorre depois do evento anterior ser diagnosticado;
 
 ### Latência
 Nesta execução busca-se verificar a latência do algoritmo VCube. A Latência indica o número de rodadas de testes necessárias para que todos os nodos sem-falha tenham informação sobre um evento que ocorreu no sistema.
