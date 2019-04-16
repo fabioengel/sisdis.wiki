@@ -36,8 +36,7 @@ Link para [log de exemplo 1](http://htmlpreview.github.io/?https://github.com/fa
 
 Link para [log de exemplo 2](http://htmlpreview.github.io/?https://github.com/fabioengel/sisdis/blob/master/TP1/tests/tp1_test02.html).
 
-Link para [log de exemplo 3](http://htmlpreview.github.io/?
-https://github.com/fabioengel/sisdis/blob/master/TP1/tests/tp1_test03.html).
+Link para [log de exemplo 3](http://htmlpreview.github.io/?https://github.com/fabioengel/sisdis/blob/master/TP1/tests/tp1_test03.html).
 
 Link para [log de exemplo 4](http://htmlpreview.github.io/?https://github.com/fabioengel/sisdis/blob/master/TP1/tests/tp1_test04.html).
 
