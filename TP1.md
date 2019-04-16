@@ -25,6 +25,7 @@ As demais funções criadas possuem como objetivo produzir um log de fácil leit
 * Node status: exibe o vetor de status de acordo com o nodo indicado.
 * Observation: exibe informações adicionais, como por exemplo, a primeira vez que um nodo observa a ocorrência de um evento ou quando um evento é completamente diagnosticado.
 
+O log distingue as rodadas de testes e após observar que o diagnóstico de um evento foi realizado, exibe um relatório indicando o evento ocorrido, quantidade de rodadas e testes necessários para seu diagnóstico por todos nodos do sistema. 
 
 ## Execução
 A seguir são demonstradas algumas execuções do algoritmo VCube em diferentes situação. Para todas as situações assume-me que:
