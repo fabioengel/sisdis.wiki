@@ -13,6 +13,11 @@ O algoritmo VCube, retirado de [1], é apresentado a seguir.
 
 ![Algoritmo VCube retirado de [1].](https://github.com/fabioengel/sisdis/blob/master/TP%200/vcube.png)
 
+## Implementação
+A implementação teve como base o TP0, mantendo a estrutura fornecida pelo programa "tempo.c". Uma nova função de nominada "executeTest" foi construída em consonância ao Algoritmo 1 descrito em [1]. No intervalo de testes cada nodo utiliza esta função. A função "executeTest" por sua vez, executa a função "whoIShouldTest" que a provê uma lista dos nodos que devem ser testados pelo nodo testador.
+
+
+
 ## Execução
 A seguir são demonstradas algumas execuções do algoritmo VCube em diferentes situação. Para todas as situações assume-me que:
 1. Todos os nodos são iniciados sem falhas;
