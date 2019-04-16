@@ -14,10 +14,16 @@ O algoritmo VCube, retirado de [1], é apresentado a seguir.
 ![Algoritmo VCube retirado de [1].](https://github.com/fabioengel/sisdis/blob/master/TP%200/vcube.png)
 
 ## Implementação
-A implementação teve como base o TP0, mantendo a estrutura fornecida pelo programa "tempo.c". Uma nova função de nominada "executeTest" foi construída em consonância ao Algoritmo 1 descrito em [1]. No intervalo de testes cada nodo livre de falha utiliza esta função. A função "executeTest" por sua vez, executa a função "whoIShouldTest" que a retorna uma lista dos nodos que devem ser testados pelo nodo testador.
+A implementação teve como base o TP0, mantendo a estrutura fornecida pelo programa "tempo.c". Uma nova função de nominada "executeTest" foi construída em consonância ao Algoritmo 1 descrito em [1]. No intervalo de testes cada nodo livre de falha utiliza esta função. A função "executeTest" por sua vez, executa a função "whoIShouldTest".
 
-Seja i o nodo testador, a função "whoIShouldTest" calcula o C_{i,s}
+Seja i o nodo testador, a função "whoIShouldTest" utiliza o seguinte principio: Antes de executar o teste no nodo j ∈ C_{i,s}, ele checa se é o primeiro nodo livre de falha em C_{j,s}. Caso seja, j deve ser testado pelo nodo i. Os nodos a serem testados são então retornados para função "executeTest" que por sua vez os executa.
 
+As demais funções criadas possuem como objetivo produzir um log de fácil leitura. O log possui a seguinte estrutura:
+* Time: indica o tempo em que a ação ocorre.
+* Test number: cada teste possui um número identificador. Na ocorrência de um teste, o número identificador é exeibido.
+* Test/Event: exibe a ação ocorrida, podendo ser a realização de um teste ou ocorrência de um evento (falha/recuperação).
+* Node status: exibe o vetor de status de acordo com o nodo indicado.
+* Observation: exibe informações adicionais, como por exemplo, a primeira vez que um nodo observa a ocorrência de um evento ou quando um evento é completamente diagnosticado.
 
 
 ## Execução
