@@ -31,7 +31,7 @@ Link para visualização do código fonte:
 [tp1_sisdis.c](https://github.com/fabioengel/sisdis/blob/master/TP1/src/tp1_sisdis.c)
 
 ## Execução
-A seguir são demonstradas algumas execuções do algoritmo VCube em diferentes situação. Para todas as situações assume-me que:
+A seguir são demonstradas algumas execuções do algoritmo VCube em diferentes situações. Para todas as situações assume-me que:
 1. Todos os nodos são iniciados sem falhas;
 2. Um evento só ocorre depois do evento anterior ser diagnosticado;
 
