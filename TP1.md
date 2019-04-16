@@ -35,8 +35,13 @@ A seguir são demonstradas algumas execuções do algoritmo VCube em diferentes 
 1. Todos os nodos são iniciados sem falhas;
 2. Um evento só ocorre depois do evento anterior ser diagnosticado;
 
-Logs:
-1. Neste exemplo são utilizados 4 nodos. Após iniciarem sem falha, os nodos de 0 a 3 sofrem falhas nestes respectivos testes: [falha nodo 0](http://htmlpreview.github.io/?https://github.com/fabioengel/sisdis/blob/master/TP1/tests/tp1_test01.0.html), [falha nodo 1](http://htmlpreview.github.io/?https://github.com/fabioengel/sisdis/blob/master/TP1/tests/tp1_test01.1.html),[falha nodo 2](http://htmlpreview.github.io/?https://github.com/fabioengel/sisdis/blob/master/TP1/tests/tp1_test01.2.html) e [falha nodo 3](http://htmlpreview.github.io/?https://github.com/fabioengel/sisdis/blob/master/TP1/tests/tp1_test01.3.html).  
+Exemplos:
+1. Neste exemplo são utilizados 4 nodos. São exibidas 4 execuções diferentes, nas quais após iniciarem sem falha, os nodos de 0 a 3 sofrem falhas: [falha nodo 0](http://htmlpreview.github.io/?https://github.com/fabioengel/sisdis/blob/master/TP1/tests/tp1_test01.0.html), [falha nodo 1](http://htmlpreview.github.io/?https://github.com/fabioengel/sisdis/blob/master/TP1/tests/tp1_test01.1.html),[falha nodo 2](http://htmlpreview.github.io/?https://github.com/fabioengel/sisdis/blob/master/TP1/tests/tp1_test01.2.html) e [falha nodo 3](http://htmlpreview.github.io/?https://github.com/fabioengel/sisdis/blob/master/TP1/tests/tp1_test01.3.html). Independente do nodo que sofre um evento, o algoritmo VCube garante a existência de no máximo 
+N log2N
+
+Observe que para todos, o número máximo 
+
+de rodadas necessárias para o diagnóstico é igual 2 (quando o nodo 3 falha) 
 
 
  e 2 eventos: [log de exemplo 1](http://htmlpreview.github.io/?https://github.com/fabioengel/sisdis/blob/master/TP1/tests/tp1_test01.html).
