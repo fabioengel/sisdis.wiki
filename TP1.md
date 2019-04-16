@@ -35,6 +35,7 @@ A seguir são demonstradas algumas execuções do algoritmo VCube em diferentes 
 1. Todos os nodos são iniciados sem falhas;
 2. Um evento só ocorre depois do evento anterior ser diagnosticado;
 
+Logs:
 1. 4 nodos e 2 eventos: [log de exemplo 1](http://htmlpreview.github.io/?https://github.com/fabioengel/sisdis/blob/master/TP1/tests/tp1_test01.html).
 
 2. 8 nodos e 4 eventos: [log de exemplo 2](http://htmlpreview.github.io/?https://github.com/fabioengel/sisdis/blob/master/TP1/tests/tp1_test02.html).
