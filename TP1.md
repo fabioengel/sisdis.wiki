@@ -35,13 +35,13 @@ A seguir são demonstradas algumas execuções do algoritmo VCube em diferentes 
 1. Todos os nodos são iniciados sem falhas;
 2. Um evento só ocorre depois do evento anterior ser diagnosticado;
 
-Link para [log de exemplo 1](http://htmlpreview.github.io/?https://github.com/fabioengel/sisdis/blob/master/TP1/tests/tp1_test01.html).
+1. 4 nodos e 2 eventos: [log de exemplo 1](http://htmlpreview.github.io/?https://github.com/fabioengel/sisdis/blob/master/TP1/tests/tp1_test01.html).
 
-Link para [log de exemplo 2](http://htmlpreview.github.io/?https://github.com/fabioengel/sisdis/blob/master/TP1/tests/tp1_test02.html).
+2. 8 nodos e 4 eventos: [log de exemplo 2](http://htmlpreview.github.io/?https://github.com/fabioengel/sisdis/blob/master/TP1/tests/tp1_test02.html).
 
-Link para [log de exemplo 3](http://htmlpreview.github.io/?https://github.com/fabioengel/sisdis/blob/master/TP1/tests/tp1_test03.html).
+3. 8 nodos e 8 eventos: [log de exemplo 3](http://htmlpreview.github.io/?https://github.com/fabioengel/sisdis/blob/master/TP1/tests/tp1_test03.html).
 
-Link para [log de exemplo 4](http://htmlpreview.github.io/?https://github.com/fabioengel/sisdis/blob/master/TP1/tests/tp1_test04.html).
+4. 16 nodos e 4 eventos: [log de exemplo 4](http://htmlpreview.github.io/?https://github.com/fabioengel/sisdis/blob/master/TP1/tests/tp1_test04.html).
 
 ### Latência
 Nesta execução busca-se verificar a latência do algoritmo VCube. A Latência indica o número de rodadas de testes necessárias para que todos os nodos sem-falha tenham informação sobre um evento que ocorreu no sistema.
