@@ -5,7 +5,7 @@ O TP0 é composto por 4 tarefas, sendo:
 
 * Tarefa 0: Editar, compilar e executar "tempo.c".
 
-  Baixe o conteúdo de [Tarefa 0](https://github.com/fabioengel/sisdis/blob/master/TP%200/Tarefa%200.zip) e execute no terminal: "make -f makefile" e "./tempo \<numero de nodos\>". 
+  Baixe o conteúdo de [Tarefa 0](https://github.com/fabioengel/sisdis/blob/master/TP%200/Tarefa%200.zip) e execute no terminal: ``make -f makefile`` e ``./tempo <numero de nodos>``. 
 
 * Tarefa 1: Cada nodo sem-falha testa o seguinte no anel.
 
