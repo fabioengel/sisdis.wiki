@@ -32,4 +32,4 @@ O TP0 é composto por 4 tarefas, sendo:
   Link para [log de exemplo](http://htmlpreview.github.io/?https://github.com/fabioengel/sisdis/blob/master/TP%200/Tarefa%204/tarefa4.html).
 
 
-<H2 ALIGN=RIGHT>Link Para <a href="https://github.com/fabioengel/sisdis/wiki/TP1/_edit">TP 1</a></H2>
+<H2 ALIGN=RIGHT>Link Para <a href="https://github.com/fabioengel/sisdis/wiki/TP1">TP 1</a></H2>
