@@ -16,7 +16,7 @@ O algoritmo VCube, retirado de [1], é apresentado a seguir.
 ## Implementação
 A implementação teve como base o TP0, mantendo a estrutura fornecida pelo programa "tempo.c". Uma nova função de nominada "executeTest" foi construída em consonância ao Algoritmo 1, descrito em [1]. No intervalo de testes cada nodo livre de falha utiliza esta função. A função "executeTest" por sua vez, executa a função "whoIShouldTest".
 
-Seja i o nodo testador, a função "whoIShouldTest" utiliza o seguinte principio: Antes de executar o teste no nodo j ∈ C_{i,s}, ele checa se é o primeiro nodo livre de falha em C_{j,s}. Caso seja, j deve ser testado pelo nodo i. Os nodos a serem testados são então retornados para função "executeTest" que por sua vez os executa.
+Seja i o nodo testador, a função "whoIShouldTest" utiliza o seguinte principio: Antes de executar o teste no nodo j ∈ C<sub>i,s<\sub>, ele checa se é o primeiro nodo livre de falha em C<sub>j,s<\sub>. Caso seja, j deve ser testado pelo nodo i. Os nodos a serem testados são então retornados para função "executeTest" que por sua vez os executa.
 
 As demais funções criadas possuem como objetivo produzir um log de fácil leitura. O log possui a seguinte estrutura:
 * Time: indica o tempo em que a ação ocorre.
@@ -37,7 +37,9 @@ A seguir são demonstradas algumas execuções do algoritmo VCube em diferentes 
 
 Exemplos:
 1. Neste exemplo são utilizados 4 nodos. São exibidas 4 execuções diferentes, nas quais após iniciarem sem falha, os nodos de 0 a 3 sofrem falhas: [falha nodo 0](http://htmlpreview.github.io/?https://github.com/fabioengel/sisdis/blob/master/TP1/tests/tp1_test01.0.html), [falha nodo 1](http://htmlpreview.github.io/?https://github.com/fabioengel/sisdis/blob/master/TP1/tests/tp1_test01.1.html),[falha nodo 2](http://htmlpreview.github.io/?https://github.com/fabioengel/sisdis/blob/master/TP1/tests/tp1_test01.2.html) e [falha nodo 3](http://htmlpreview.github.io/?https://github.com/fabioengel/sisdis/blob/master/TP1/tests/tp1_test01.3.html). Independente do nodo que sofre um evento, o algoritmo VCube garante a existência de no máximo 
-N log2N
+N log<sub>2</sub>N
+
+
 
 Observe que para todos, o número máximo 
 
