@@ -27,13 +27,13 @@ As demais funções criadas possuem como objetivo produzir um log de fácil leit
 
 O log distingue as rodadas de testes e após observar que o diagnóstico de um evento foi realizado, exibe um relatório indicando o evento ocorrido, quantidade de rodadas e testes necessários para seu diagnóstico por todos nodos do sistema. 
 
-Link para visualização do código fonte: 
-[tp1_sisdis.c](https://github.com/fabioengel/sisdis/blob/master/TP1/src/tp1_sisdis.c)
-Para executá-lo basta: 
-make -f makefile
-./tp1_sisdis <número_de_nodos>
+Para utilizar o código deste trabalho, baixe os arquivos de [TP 1](https://github.com/fabioengel/sisdis/tree/master/TP1/src). O código fonte do arquivo principal pode ser visualizado por meio deste link: [tp1_sisdis.c](https://github.com/fabioengel/sisdis/blob/master/TP1/src/tp1_sisdis.c)
 
-Os logs neste trabalho são apresentados no formato html. Para sua geração foi utilizada a ferramenta [aha](http://manpages.ubuntu.com/manpages/bionic/man1/aha.1.html). Após compilar o código utilize o seguinte comnado para seu uso: ./tp1_sisdis <numero_de_nodos> | aha > arquivo.html
+Para executar o código utilize: 
+``make -f makefile``
+``./tp1_sisdis <número_de_nodos>``
+
+Os logs neste trabalho são apresentados no formato html. Para sua geração foi utilizada a ferramenta [aha](http://manpages.ubuntu.com/manpages/bionic/man1/aha.1.html). Após compilar o código utilize o seguinte comando para seu uso: ``./tp1_sisdis <numero_de_nodos> | aha > arquivo.html``.
 
 
 ## Execução
