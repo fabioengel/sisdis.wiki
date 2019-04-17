@@ -9,7 +9,7 @@ No VCube cada nodo mantém um vetor denominado timestamp que armazena os estados
 
 O VCube utiliza uma estratégia de testes que emprega a organização dos nodos do sistema em tamanhos progressivos de clusters. Isto faz com que um nodo seja testado por um único nodo de cada cluster. Além disto, é garantido que o número de testes executados é logarítmico em seu pior caso.
 
-O algoritmo VCube, retirado de [1], é apresentado a seguir.
+O algoritmo VCube executado pelo i-ésimo nodo, retirado de [1], é apresentado a seguir.
 
 ![Algoritmo VCube retirado de [1].](https://github.com/fabioengel/sisdis/blob/master/TP%200/vcube.png)
 
@@ -29,6 +29,12 @@ O log distingue as rodadas de testes e após observar que o diagnóstico de um e
 
 Link para visualização do código fonte: 
 [tp1_sisdis.c](https://github.com/fabioengel/sisdis/blob/master/TP1/src/tp1_sisdis.c)
+Para executá-lo basta: 
+make -f makefile
+./tp1_sisdis <número_de_nodos>
+
+Os logs neste trabalho são apresentados no formato html. Para sua geração foi utilizada a ferramenta [aha](http://manpages.ubuntu.com/manpages/bionic/man1/aha.1.html). Após compilar o código utilize o seguinte comnado para seu uso: ./tp1_sisdis <numero_de_nodos> | aha > arquivo.html
+
 
 ## Execução
 A seguir são demonstradas algumas execuções do algoritmo VCube em diferentes situações. Para todas as situações assume-me que:
