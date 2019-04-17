@@ -40,7 +40,7 @@ Exemplos:
 
 2. [Log de exemplo 2](http://htmlpreview.github.io/?https://github.com/fabioengel/sisdis/blob/master/TP1/tests/tp1_test02.html) - Neste exemplo são considerados 8 nodos. Os nodos 4 e 7 falham em momentos distintos e recuperam-se também em momentos distintos. O algoritmo VCube permite que um nodo obtenha informações sobre um nodo a partir de diversos outros nodos. Veja, por exemplo, este log. O nodo 4 falha no tempo igual a 31. Na rodada de testes seguinte, o nodo 0 é o primeiro a observar este evento (teste número 75). O nodo 1 adquire conhecimento deste evento a partir do teste realizado sobre o nodo 0 (teste número 76). Desta mesma forma os demais nodos vão obtendo informação sobre este evento, seja diretamente (consultando nodo 4) ou indiretamente como exemplificado.
 
-3. [Log de exemplo 3](http://htmlpreview.github.io/?https://github.com/fabioengel/sisdis/blob/master/TP1/tests/tp1_test03.html).
+3. [Log de exemplo 3](http://htmlpreview.github.io/?https://github.com/fabioengel/sisdis/blob/master/TP1/tests/tp1_test03.html) - Este exemplo ilustra a situação de pior caso do algoritmo Hi-ADSD [2], no qual a quantidade de testes alcança N<sup>2</sup>/4. O VCube apresentou uma significativa melhoria em relação Hi-ADSD, garantindo que a quantidade de testes executados mantenha-se na ordem logarítmica mesmo no pior caso.
 
 4. [Log de exemplo 4](http://htmlpreview.github.io/?https://github.com/fabioengel/sisdis/blob/master/TP1/tests/tp1_test04.html).16 nodos e 4 eventos
 
