@@ -119,7 +119,7 @@ Os logs neste trabalho são apresentados no formato html. Para sua geração foi
 ``./tp1_sisdis <numero_de_nodos> | aha > arquivo.html``.
 
 
-## Execução
+## Utilização
 A seguir são demonstradas algumas execuções do algoritmo VCube em diferentes situações. Para todas as situações assume-me que:
 1. Todos os nodos são iniciados sem falhas;
 2. Um evento só ocorre depois do evento anterior ser diagnosticado;
