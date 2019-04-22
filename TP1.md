@@ -104,6 +104,8 @@ As demais funções criadas possuem como objetivo produzir um log de fácil leit
 
 O log distingue as rodadas de testes e após observar que o diagnóstico de um evento foi realizado, exibe um relatório indicando o evento ocorrido, quantidade de rodadas e testes necessários para seu diagnóstico por todos nodos do sistema. 
 
+### Execução
+
 Para utilizar o código deste trabalho, baixe os arquivos de [TP 1](https://github.com/fabioengel/sisdis/tree/master/TP1/src). O código fonte do arquivo principal pode ser visualizado por meio deste link: [tp1_sisdis.c](https://github.com/fabioengel/sisdis/blob/master/TP1/src/tp1_sisdis.c)
 
 Para executar o código utilize: 
