@@ -18,7 +18,12 @@ A implementação teve como base o TP0, mantendo a estrutura fornecida pelo prog
 
 Seja i o nodo testador, a função "whoIShouldTest" utiliza o seguinte principio: Antes de executar o teste no nodo j ∈ C<sub>i,s</sub>, ele checa se é o primeiro nodo livre de falha em C<sub>j,s</sub>. Caso seja, j deve ser testado pelo nodo i. Os nodos a serem testados são então retornados para função "executeTest" que por sua vez os executa.
 
-Considere o seguinte exemplo a seguir a fim de compreender a funçã "whoIShouldTest".
+Para melhor compreender a função "whoIShouldTest" considere o exemplo a seguir. Neste exemplo considera-se a existência de um sistema com 8 nodos. Em um dado momento, o nodo 2  possui o token e deverá realizar seus testes, portanto, temos i = 2. Seu vetor de estados correspondente apresenta-se da seguinte forma: [2 2 4 1 0 3 2 2]. Seu vetor indica que os nodos 3 e 5 estão falhos (valores ímpares indicam nodos falhos) e os demais livres de falhas (valores pares indicam nodos livre de falhar). 
+
+C<sub>i,s</sub> <span>&#8594;</span> C<sub>2,1</sub>
+
+
+Considere o seguinte exemplo a seguir a fim de compreender a função "whoIShouldTest". 
 
 <table>
   <tr>
