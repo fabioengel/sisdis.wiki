@@ -16,6 +16,7 @@ O algoritmo VCube executado pelo i-ésimo nodo, retirado de [1], é apresentado 
 ## Implementação
 A implementação teve como base o TP0, mantendo a estrutura fornecida pelo programa "tempo.c". Uma nova função denominada "executeTest" foi construída em consonância ao Algoritmo 1, descrito em [1]. No intervalo de testes cada nodo livre de falha utiliza esta função. A função "executeTest" por sua vez, executa a função "whoIShouldTest".
 
+### whoIShouldTest
 Seja i o nodo testador, a função "whoIShouldTest" utiliza o seguinte principio: Antes de executar o teste no nodo j ∈ C<sub>i,s</sub>, ele checa se é o primeiro nodo livre de falha em C<sub>j,s</sub>. Caso seja, j deve ser testado pelo nodo i. Os nodos a serem testados são então retornados para função "executeTest" que por sua vez os executa.
 
 Para melhor compreender a função "whoIShouldTest" considere o exemplo a seguir. Neste exemplo utilizam-se 8 nodos. Em um dado momento, o nodo 2  possui o token e deve realizar seus testes, portanto, temos i = 2. Seu vetor de estados correspondente apresenta-se da seguinte forma: ``[0 0 0 1 0 1 0 0]``. Seu vetor indica que os nodos 3 e 5 estão falhos (valores ímpares indicam nodos falhos) e os demais livres de falhas (valores pares indicam nodos livres de falhas). Para cada valor de s, tal que s = 1, ..., Log n (neste exemplo s = 1, 2 e 3), calcula-se a função C<sub>i,s</sub>. Os resultados desta função são apresentados pela tabela abaixo.
@@ -91,6 +92,8 @@ C<sub>j,s</sub> <span>&#8594;</span> C<sub>4,3</sub> = [0,1,2,<s>3</s>].
 C<sub>j,s</sub> <span>&#8594;</span> C<sub>5,3</sub> = [1,0,<s>3</s>,2].
 
 As situações nas quais o nodo i é o primeiro nodo livre de erros e consequentemente deve testar o nodo j estão indicadas com o símbolo <span>&#10004;</span>. Deste modo, verifica-se que o nodo 2 deve testar os seguintes nodos: 3, 0, 1, 6 e 7. A fim de comprovar esta situação foi gerado um log com o cenário descrito. Ele pode ser visualizado por meio deste link: [exemplo](http://htmlpreview.github.io/?https://github.com/fabioengel/sisdis/blob/master/TP1/tests/exemplo.html). Observe que a situação ocorre a partir do teste de número 165. 
+
+### Log
 
 As demais funções criadas possuem como objetivo produzir um log de fácil leitura. O log possui a seguinte estrutura:
 * Time: indica o tempo em que a ação ocorre.
