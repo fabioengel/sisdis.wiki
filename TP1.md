@@ -67,7 +67,7 @@ Para melhor compreender a função "whoIShouldTest" considere o exemplo a seguir
   </tr>
 </table>
 
-O valor (ou valores) obtido(s) por esta função é (são) representado(s) pela variável j. Assim, para cada j obtido calcula a função C<sub>j,s</sub> (também utilizando a tabela vista anteriormente). Verifica-se então, se o nodo i corresponde ao primeiro nodo sem falha obtido por meio da função  C<sub>j,s</sub>. Se esta condição for satisfeita, o nodo i deverá testar o nodo j. Veja como ocorre na situação descrita no exemplo corrente:
+O valor (ou valores) obtido(s) por esta função é (são) representado(s) pela variável j. Assim, para cada j obtido calcula-se a função C<sub>j,s</sub> (também utilizando a tabela vista anteriormente). Verifica-se então, se o nodo i corresponde ao primeiro nodo sem falha obtido por meio da função  C<sub>j,s</sub>. Se esta condição for satisfeita, o nodo i deverá testar o nodo j. Veja como ocorre na situação descrita no exemplo corrente:
 
 Para s = 1:
 * C<sub>i,s</sub> <span>&#8594;</span> C<sub>2,1</sub> <span>&#8594;</span> j = {3} <span>&#8594;</span> C<sub>j,s</sub> <span>&#8594;</span> C<sub>3,1</sub> = [2]. <span>&#10004;</span>
@@ -90,6 +90,7 @@ C<sub>j,s</sub> <span>&#8594;</span> C<sub>4,3</sub> = [0,1,2,<s>3</s>].
 <span>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;</span>
 C<sub>j,s</sub> <span>&#8594;</span> C<sub>5,3</sub> = [1,0,<s>3</s>,2].
 
+As situações nas quais o nodo i deve testar o nodo j estão indicadas com o símbolo <span>&#10004;</span>. Deste modo, verifica-se que o nodo 2 deve testar os seguintes nodos: 3, 0, 1, 6 e 7. A fim de comprovar esta situação foi gerado um logo com o cenário descrito. Ele pode ser visualizado por meio deste link.
 
 As demais funções criadas possuem como objetivo produzir um log de fácil leitura. O log possui a seguinte estrutura:
 * Time: indica o tempo em que a ação ocorre.
