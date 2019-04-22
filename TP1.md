@@ -18,6 +18,55 @@ A implementação teve como base o TP0, mantendo a estrutura fornecida pelo prog
 
 Seja i o nodo testador, a função "whoIShouldTest" utiliza o seguinte principio: Antes de executar o teste no nodo j ∈ C<sub>i,s</sub>, ele checa se é o primeiro nodo livre de falha em C<sub>j,s</sub>. Caso seja, j deve ser testado pelo nodo i. Os nodos a serem testados são então retornados para função "executeTest" que por sua vez os executa.
 
+Considere o seguinte exemplo a seguir a fim de compreender a funçã "whoIShouldTest".
+
+<table>
+  <tr>
+    <th>s</th>
+    <th>C<sub>0,s</sub></th>
+    <th>C<sub>1,s</sub></th>
+    <th>C<sub>2,s</sub></th>
+    <th>C<sub>3,s</sub></th>
+    <th>C<sub>4,s</sub></th>
+    <th>C<sub>5,s</sub></th>
+    <th>C<sub>6,s</sub></th>
+    <th>C<sub>7,s</sub></th>
+  </tr>
+  <tr>
+    <td>1</td>
+    <td>1</td>
+    <td>0</td>
+    <td>3</td>
+    <td>2</td>
+    <td>5</td>
+    <td>4</td>
+    <td>7</td>
+    <td>6</td>
+  </tr>
+  <tr>
+    <td>2</td>
+    <td>2,3</td>
+    <td>3,2</td>
+    <td>0,1</td>
+    <td>1,0</td>
+    <td>6,7</td>
+    <td>7,6</td>
+    <td>4,5</td>
+    <td>5,4</td>
+  </tr>
+  <tr>
+    <td>3</td>
+    <td>4,5,6,7</td>
+    <td>5,4,7,6</td>
+    <td>6,7,4,5</td>
+    <td>7,6,5,4</td>
+    <td>0,1,2,3</td>
+    <td>1,0,3,2</td>
+    <td>2,3,0,1</td>
+    <td>3,2,1,0</td>
+  </tr>
+</table>
+
 As demais funções criadas possuem como objetivo produzir um log de fácil leitura. O log possui a seguinte estrutura:
 * Time: indica o tempo em que a ação ocorre.
 * Test number: cada teste possui um número identificador. Na ocorrência de um teste, o número identificador é exeibido.
