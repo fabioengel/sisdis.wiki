@@ -26,8 +26,20 @@ Para s = 1:
 Para s = 2:
 * C<sub>i,s</sub> <span>&#8594;</span> C<sub>2,2</sub>  <span>&#8594;</span> j = [0,1]  <span>&#8594;</span>  C<sub>j,s</sub> <span>&#8594;</span> C<sub>0,2</sub> = [2,3].
 
-<span>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;</span> C<sub>j,s</sub> <span>&#8594;</span> 
+<span>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;</span>
 C<sub>j,s</sub> <span>&#8594;</span> C<sub>1,2</sub> = [3,2]
+
+Para s = 3:
+* C<sub>i,s</sub> <span>&#8594;</span> C<sub>2,3</sub>  <span>&#8594;</span> j = [6,7,4,5]  <span>&#8594;</span>  C<sub>j,s</sub> <span>&#8594;</span> C<sub>6,3</sub> = [2,3,0,1].
+
+<span>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;</span>
+C<sub>j,s</sub> <span>&#8594;</span> C<sub>7,3</sub> = [3,2,1,0].
+
+<span>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;</span>
+C<sub>j,s</sub> <span>&#8594;</span> C<sub>4,3</sub> = [0,1,2,3].
+
+<span>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;</span>
+C<sub>j,s</sub> <span>&#8594;</span> C<sub>5,3</sub> = [1,0,3,2].
 
 <table>
   <tr>
