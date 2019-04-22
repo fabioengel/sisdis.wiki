@@ -21,15 +21,13 @@ Seja i o nodo testador, a função "whoIShouldTest" utiliza o seguinte principio
 Para melhor compreender a função "whoIShouldTest" considere o exemplo a seguir. Neste exemplo utilizam-se 8 nodos. Em um dado momento, o nodo 2  possui o token e deve realizar seus testes, portanto, temos i = 2. Seu vetor de estados correspondente apresenta-se da seguinte forma: [2 2 4 1 0 3 2 2]. Seu vetor indica que os nodos 3 e 5 estão falhos (valores ímpares indicam nodos falhos) e os demais livres de falhas (valores pares indicam nodos livres de falhas). Para cada valor de s, tal que s = 1,...,Log n, neste exemplo s = 1,2 e 3, faz-se:
 
 Para s = 1:
-
-C<sub>i,s</sub> <span>&#8594;</span> C<sub>2,1</sub> <span>&#8594;</span> j = [3] <span>&#8594;</span> C<sub>j,s</sub> <span>&#8594;</span> C<sub>2,3</sub> = [2]
+* C<sub>i,s</sub> <span>&#8594;</span> C<sub>2,1</sub> <span>&#8594;</span> j = [3] <span>&#8594;</span> C<sub>j,s</sub> <span>&#8594;</span> C<sub>2,3</sub> = [2]
 
 Para s = 2:
+* C<sub>i,s</sub> <span>&#8594;</span> C<sub>2,2</sub>  <span>&#8594;</span> j = [0,1]  <span>&#8594;</span>  C<sub>j,s</sub> <span>&#8594;</span> C<sub>0,2</sub> = [2,3].
 
-C<sub>i,s</sub> <span>&#8594;</span> C<sub>2,2</sub> <span>&#8594;</span> j = [0,1] <span>&#8594;</span> C<sub>j,s</sub> <span>&#8594;</span> C<sub>0,2</sub> = [2,3]
-
-      C<sub>j,s</sub> <span>&#8594;</span> C<sub>1,2</sub> = [3,2]
-
+<span>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;</span> C<sub>j,s</sub> <span>&#8594;</span> 
+C<sub>j,s</sub> <span>&#8594;</span> C<sub>1,2</sub> = [3,2]
 
 <table>
   <tr>
