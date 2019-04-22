@@ -14,7 +14,7 @@ O algoritmo VCube executado pelo i-ésimo nodo, retirado de [1], é apresentado 
 ![Algoritmo VCube retirado de [1].](https://github.com/fabioengel/sisdis/blob/master/TP%200/vcube.png)
 
 ## Implementação
-A implementação teve como base o TP0, mantendo a estrutura fornecida pelo programa "tempo.c". Uma nova função de nominada "executeTest" foi construída em consonância ao Algoritmo 1, descrito em [1]. No intervalo de testes cada nodo livre de falha utiliza esta função. A função "executeTest" por sua vez, executa a função "whoIShouldTest".
+A implementação teve como base o TP0, mantendo a estrutura fornecida pelo programa "tempo.c". Uma nova função denominada "executeTest" foi construída em consonância ao Algoritmo 1, descrito em [1]. No intervalo de testes cada nodo livre de falha utiliza esta função. A função "executeTest" por sua vez, executa a função "whoIShouldTest".
 
 Seja i o nodo testador, a função "whoIShouldTest" utiliza o seguinte principio: Antes de executar o teste no nodo j ∈ C<sub>i,s</sub>, ele checa se é o primeiro nodo livre de falha em C<sub>j,s</sub>. Caso seja, j deve ser testado pelo nodo i. Os nodos a serem testados são então retornados para função "executeTest" que por sua vez os executa.
 
@@ -67,8 +67,9 @@ Para melhor compreender a função "whoIShouldTest" considere o exemplo a seguir
   </tr>
 </table>
 
-Para s = 1:
+O valor (ou valores) obtido(s) por esta função é (são) representado(s) pela variável j. Assim, para cada j obtido calcula a função C<sub>j,s</sub> (também utilizando a tabela vista anteriormente). Verifica-se então, se o nodo i corresponde ao primeiro nodo sem falha obtido por meio da função  C<sub>j,s</sub>. Se esta condição for satisfeita, o nodo i deverá testar o nodo j. Veja como ocorre na situação descrita no exemplo corrente:
 
+Para s = 1:
 * C<sub>i,s</sub> <span>&#8594;</span> C<sub>2,1</sub> <span>&#8594;</span> j = {3} <span>&#8594;</span> C<sub>j,s</sub> <span>&#8594;</span> C<sub>3,1</sub> = [2]. <span>&#10004;</span>
 
 Para s = 2:
