@@ -3,7 +3,7 @@
 O trabalho prático 2 (TP2) consiste na implementação do algoritmo de best-effort broadcast sobre o VCube no ambiente de simulação SMPL.
 
 ## Best-effort broadcast
-Abstrações de comunicação por broadcast são utilizadas para disseminação de informação entre um conjunto de processos. Os tipos destas abstrações diferem-se de acordo com o nível de confiabilidade da disseminação da informação. Este trabalho possui como particular interesse, a abstração best-effort broadcast. A best-effort broadcast garante que todo processo correto entregue (deliver) o mesmo conjunto de mensagem se o emissor estiver correto.
+Abstrações de comunicação por broadcast são utilizadas para disseminação de informação entre um conjunto de processos. Os tipos destas abstrações diferem-se de acordo com o nível de confiabilidade da disseminação da informação. Este trabalho possui como particular interesse, a abstração best-effort broadcast. A best-effort broadcast garante que todo processo correto entregue (_deliver_) o mesmo conjunto de mensagem se o emissor estiver correto.
 
 O custo em garantir a confiabilidade é apenas do processo emissor. Os processos restantes não precisam se preocupar em garantir a confiabilidade das mensagens recebidas. Por outro lado, nenhum garantia é feita no caso do emissor falhar. 
 
@@ -56,12 +56,11 @@ Execuções:
 * Nodo 00 <span>&#8594;</span> ("msg_00_01", s = 2) <span>&#8594;</span> Nodo 02
 * Nodo 00 <span>&#8594;</span> ("msg_00_01", s = 3) <span>&#8594;</span> Nodo 04
 
-O nodo do cluster s = 1 apenas recebe a mensagem e realiza a entrega. Os nodos do cluster s > 1 devem reenviar s-1 mensagens para seus respectivos clusters. Deste modo, o nodo 01 apenas entrega a mensagem (deliver) e o nodos 2 e 4 encaminham a mensagem. 
+O nodo do cluster s = 1 apenas recebe a mensagem e realiza a entrega. Os nodos do cluster s > 1 devem reenviar s-1 mensagens para seus respectivos clusters. Deste modo, o nodo 01 apenas entrega a mensagem (_deliver_) e o nodos 2 e 4 encaminham a mensagem. 
 
-<p style="font-size:4px;"> 
 * Nodo 00 <span>&#8594;</span> ("msg_00_01", s = 1) <span>&#8594;</span> Nodo 01
 * Nodo 00 <span>&#8594;</span> ("msg_00_01", s = 2) <span>&#8594;</span> Nodo 02 <span>&#8594;</span> ("msg_00_01", s = 1) <span>&#8594;</span> Nodo 03
 * Nodo 00 <span>&#8594;</span> ("msg_00_01", s = 3) <span>&#8594;</span> Nodo 04 <span>&#8594;</span> ("msg_00_01", s = 1) <span>&#8594;</span> Nodo 05
 
 <span>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;</span> <span>&#8594;</span> ("msg_00_01", s = 2) <span>&#8594;</span> Nodo 06 <span>&#8594;</span> ("msg_00_01", s = 1) <span>&#8594;</span> Nodo 07
-</p> 
+
