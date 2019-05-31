@@ -49,3 +49,9 @@ A seguir são demonstradas algumas execuções da implementação em diferentes 
 1. Envio de broadcast ocorre apenas após todos os eventos serem diagnosticados por todos os nodos do sistema.
 2. Caso 1 seja violado, a aplicação exibirá um aviso.
 
+Execuções:
+1. [Log de exemplo 1]() Este é um exemplo básico, apresentando em sala de aula. Considera-se um sistema com 8 nodos, todos corretos. O nodo emissor, neste exemplo o nodo 0, envia a mensagem "msg_00_01" em broadcast. O emissor envia até Log N mensagens para o primeiro nodo sem falha de cada cluster. 
+
+Nodo 0 <span>&#8594;</span> s = 1 <span>&#8594;</span> Nodo 1
+Nodo 0 <span>&#8594;</span> s = 2 <span>&#8594;</span> Nodo 2
+Nodo 0 <span>&#8594;</span> s = 3 <span>&#8594;</span> Nodo 4
