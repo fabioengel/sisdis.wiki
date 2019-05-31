@@ -84,3 +84,6 @@ Veja que todos os nodos corretos recebem a mensagem e podem realizar a entrega (
 3. [Log de exemplo 3:](http://htmlpreview.github.io/?https://github.com/fabioengel/sisdis/blob/master/TP2/tests/tp2_test03.html)O terceiro exemplo apenas apresenta um número maior de eventos e duas atividades de broadcast. Desta vez, o emissor é o nodo 05. Com todos nodos do sistema corretos, o envio ocorre assim como o exemplo 1. Após Todos os nodos do cluster que contém os nodos 00, 01, 02 e 03 falharem, ocorre um novo envio de broadcast pelo nodo 05. Tendo conhecimento dos nodos corretos, o nodo 05 limita-se a enviar para os nodos 04 e 07. A mensagem para o cluster s = 3, portanto, não é transmitida. Sendo assim, apenas o nodo 07 retransmite a mensagem para o nodo 06. Veja:
 * 05 <span>&#8594;</span> ("msg_00_01", s = 1) <span>&#8594;</span> 04
 * 05 <span>&#8594;</span> ("msg_00_01", s = 2) <span>&#8594;</span> 07 <span>&#8594;</span> ("msg_00_01", s = 1) <span>&#8594;</span> 06
+
+# Referências
+Christian Cachin, Rachid Guerraoui, and Lus Rodrigues. 2011. Introduction to Reliable and Secure Distributed Programming (2nd ed.). Springer Publishing Company, Incorporated.
