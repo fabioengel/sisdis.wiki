@@ -50,11 +50,11 @@ A seguir são demonstradas algumas execuções da implementação em diferentes 
 2. Caso 1 seja violado, a aplicação exibirá um aviso.
 
 Execuções:
-1. [Log de exemplo 1:](http://htmlpreview.github.io/?https://github.com/fabioengel/sisdis/blob/master/TP2/tests/tp2_test01.html) Este é um exemplo básico, apresentando em sala de aula. Considera-se um sistema com 8 nodos, todos corretos. O nodo emissor, neste exemplo o nodo 00, envia a mensagem "msg_00_01" em broadcast. O emissor envia até Log N mensagens para o primeiro nodo sem falha de cada cluster. Junto a mensagem, é enviada o índice "s" que representa o cluster para o qual o nodo emissor está enviando. Veja passo a passo:
+1. [Log de exemplo 1:](http://htmlpreview.github.io/?https://github.com/fabioengel/sisdis/blob/master/TP2/tests/tp2_test01.html) Este é um exemplo básico, apresentando em sala de aula. Considera-se um sistema com 8 nodos, todos corretos. O nodo emissor, neste exemplo o nodo 00, envia a mensagem "msg_00_01" em broadcast. O emissor envia até Log N mensagens para o primeiro nodo sem falha de cada cluster. Junto a mensagem, é enviada o índice "s" que representa o cluster para o qual o nodo emissor está enviando. Veja:
 
-* Nodo 00 <span>&#8594;</span> ("msg_00_01", s = 1) <span>&#8594;</span> Nodo 01
-* Nodo 00 <span>&#8594;</span> ("msg_00_01", s = 2) <span>&#8594;</span> Nodo 02
-* Nodo 00 <span>&#8594;</span> ("msg_00_01", s = 3) <span>&#8594;</span> Nodo 04
+* 00 <span>&#8594;</span> ("msg_00_01", s = 1) <span>&#8594;</span> 01
+* 00 <span>&#8594;</span> ("msg_00_01", s = 2) <span>&#8594;</span> 02
+* 00 <span>&#8594;</span> ("msg_00_01", s = 3) <span>&#8594;</span> 04
 
 O nodo do cluster s = 1 apenas recebe a mensagem e realiza a entrega. Os nodos do cluster s > 1 devem reenviar s-1 mensagens para seus respectivos clusters. Deste modo, o nodo 01 apenas entrega a mensagem (_deliver_) e o nodos 2 e 4 encaminham a mensagem. 
 
