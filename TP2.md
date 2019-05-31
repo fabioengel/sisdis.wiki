@@ -45,3 +45,7 @@ Os logs neste trabalho são apresentados no formato html. Para sua geração foi
 
 
 ## Execuções
+A seguir são demonstradas algumas execuções da implementação em diferentes situações. Para todas as situações assume-me que:
+1. Envio de broadcast ocorre apenas após todos os eventos serem diagnosticados por todos os nodos do sistema.
+2. Caso 1 seja violado, a aplicação exibirá um aviso.
+
