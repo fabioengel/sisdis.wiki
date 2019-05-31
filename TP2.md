@@ -73,8 +73,10 @@ Observa-se que todos os nodos do sistema recebem a mensagem "msg_00_01" e podem 
 * 00 <span>&#8594;</span> ("msg_00_01", s = 2) <span>&#8594;</span> 02
 * 00 <span>&#8594;</span> ("msg_00_01", s = 5) <span>&#8594;</span> 05
 
-Note que o nodo 05 não encaminha a mensagem para seu cluster s = 1, uma vez que, o nodo a receber a mensagem seria o nodo 04. O nodo encaminha apenas para seu cluster s = 2 (para o nodo 7). O nodo 7, por sua vez, encaminha a mensagem para seu cluster s = 1 (nodo 06). Portanto, todos os nodos corretos recebem a mensagem e podem realizar a entrega (_deliver_).
+Note que o nodo 05 não encaminha a mensagem para seu cluster s = 1, uma vez que, o nodo a receber a mensagem seria o nodo 04. O nodo encaminha apenas para seu cluster s = 2 (para o nodo 7). O nodo 7, por sua vez, encaminha a mensagem para seu cluster s = 1 (nodo 06).
 
 * 00 <span>&#8594;</span> ("msg_00_01", s = 1) <span>&#8594;</span> 01
 * 00 <span>&#8594;</span> ("msg_00_01", s = 2) <span>&#8594;</span> 02 <span>&#8594;</span> ("msg_00_01", s = 1) <span>&#8594;</span> 03
 * 00 <span>&#8594;</span> ("msg_00_01", s = 3) <span>&#8594;</span> 05 <span>&#8594;</span> ("msg_00_01", s = 2) <span>&#8594;</span> 07 <span>&#8594; ("msg_00_01", s = 1) <span>&#8594;</span> 06
+
+Veja que todos os nodos corretos recebem a mensagem e podem realizar a entrega (_deliver_).
