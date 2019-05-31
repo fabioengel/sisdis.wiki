@@ -10,3 +10,4 @@
 Links:
 * <a href="https://github.com/fabioengel/sisdis/wiki/TP0">TP 0</a>
 * <a href="https://github.com/fabioengel/sisdis/wiki/TP1">TP 1</a>
+* <a href="https://github.com/fabioengel/sisdis/wiki/TP2">TP 2</a>
