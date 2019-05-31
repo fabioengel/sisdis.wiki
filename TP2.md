@@ -12,4 +12,7 @@ A best-effort broadcas é caracterizada por três propriedades:
 * No duplication - Uma mensagem qualquer não é entregue mais de uma vez.
 * No creation - Toda mensagem que é entregue foi efetivamente transmitida por broadcast. Em outras palavras, Não há mensagens espúrias.
 
- No algoritmo qualquer nodo pode ser a origem do broadcast. A origem envia (no máximo) logN mensagens, uma para o primeiro nodo sem falha de cada cluster. Nas mensagens o transmissor informa ao receptor qual o índice do seu cluster ("s"). Os nodos que recebem a mensagem estando no cluster de índice s=1 são folhas e não tem que retransmitir. Por outro lado, um nodo em um cluster de índice s>1 transmite s-1 mensagens, para o primeiro nodo sem falha de seus clusters 1, 2,..., s-1.
+## Implementação
+O algoritmo de best-effort broadcast foi implementado sobre o TP2. Foram retiradas as exibições de informações referentes aos testes e mantido apenas informações sobre eventos e relatórios de eventos diagnosticados. A implementação seguiu a orientação fornecida pela professor da disciplina, reproduzida a seguir.
+
+> No algoritmo qualquer nodo pode ser a origem do broadcast. A origem envia (no máximo) logN mensagens, uma para o primeiro nodo sem falha de cada cluster. Nas mensagens o transmissor informa ao receptor qual o índice do seu cluster ("s"). Os nodos que recebem a mensagem estando no cluster de índice s=1 são folhas e não tem que retransmitir. Por outro lado, um nodo em um cluster de índice s>1 transmite s-1 mensagens, para o primeiro nodo sem falha de seus clusters 1, 2,..., s-1.
