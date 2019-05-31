@@ -55,3 +55,10 @@ Execuções:
 * Nodo 0 <span>&#8594;</span> ("msg_00_01", s = 1) <span>&#8594;</span> Nodo 1
 * Nodo 0 <span>&#8594;</span> ("msg_00_01", s = 2) <span>&#8594;</span> Nodo 2
 * Nodo 0 <span>&#8594;</span> ("msg_00_01", s = 3) <span>&#8594;</span> Nodo 4
+
+O nodo do cluster s = 1 apenas recebe a mensagem e realiza a entrega. Os nodos do cluster s > 1 devem reenviar s-1 mensagens para seus respectivos clusters:
+
+* Nodo 0 <span>&#8594;</span> ("msg_00_01", s = 1) <span>&#8594;</span> Nodo 1
+* Nodo 0 <span>&#8594;</span> ("msg_00_01", s = 2) <span>&#8594;</span> Nodo 2 <span>&#8594;</span> ("msg_00_01", s = 2) <span>&#8594;</span> Nodo 3
+* Nodo 0 <span>&#8594;</span> ("msg_00_01", s = 3) <span>&#8594;</span> Nodo 4
+
