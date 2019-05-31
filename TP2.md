@@ -66,3 +66,4 @@ O nodo do cluster s = 1 apenas recebe a mensagem e realiza a entrega. Os nodos d
 <span>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;</span> 
  ("msg_00_01", s = 1) <span>&#8594;</span> Nodo 07
 
+Observa-se que todos os nodos do sistema recebem a mensagem "msg_00_01" e podem realizar a entrega.
