@@ -56,7 +56,7 @@ Execuções:
 * 00 <span>&#8594;</span> ("msg_00_01", s = 2) <span>&#8594;</span> 02
 * 00 <span>&#8594;</span> ("msg_00_01", s = 3) <span>&#8594;</span> 04
 
-O nodo do cluster s = 1 apenas recebe a mensagem e realiza a entrega. Os nodos do cluster s > 1 devem reenviar s-1 mensagens para seus respectivos clusters. Deste modo, o nodo 01 apenas entrega a mensagem (_deliver_) e o nodos 2 e 4 encaminham a mensagem. 
+O nodo do cluster s = 1 apenas recebe a mensagem e realiza a entrega. Os nodos do cluster s > 1 devem reenviar s - 1 mensagens para seus respectivos clusters. Deste modo, o nodo 01 apenas entrega a mensagem (_deliver_) e o nodos 2 e 4 encaminham a mensagem. 
 
 * 00 <span>&#8594;</span> ("msg_00_01", s = 1) <span>&#8594;</span> 01
 * 00 <span>&#8594;</span> ("msg_00_01", s = 2) <span>&#8594;</span> 02 <span>&#8594;</span> ("msg_00_01", s = 1) <span>&#8594;</span> 03
@@ -66,3 +66,14 @@ O nodo do cluster s = 1 apenas recebe a mensagem e realiza a entrega. Os nodos d
  ("msg_00_01", s = 1) <span>&#8594;</span> 07
 
 Observa-se que todos os nodos do sistema recebem a mensagem "msg_00_01" e podem realizar a entrega.
+
+1. [Log de exemplo 2:](http://htmlpreview.github.io/?https://github.com/fabioengel/sisdis/blob/master/TP2/tests/tp2_test02.html) O segundo exemplo considera o mesmo cenário do exemplo anterior, porém, com o nodo 04 estando falho. Desta maneira, o nodo envia também no máximo Log N mensagens. Diferente do exemplo anterior, o nodo 05 recebe a mensagem ao invés do nodo 04 (falho). Isto é, o nodo 00 envia a mensagem para o primeiro nodo livre de falha do cluster. Veja:
+
+* 00 <span>&#8594;</span> ("msg_00_01", s = 1) <span>&#8594;</span> 01
+* 00 <span>&#8594;</span> ("msg_00_01", s = 2) <span>&#8594;</span> 02
+* 00 <span>&#8594;</span> ("msg_00_01", s = 5) <span>&#8594;</span> 05
+
+A seguir, 
+* 00 <span>&#8594;</span> ("msg_00_01", s = 1) <span>&#8594;</span> 01
+* 00 <span>&#8594;</span> ("msg_00_01", s = 2) <span>&#8594;</span> 02 <span>&#8594;</span> ("msg_00_01", s = 1) <span>&#8594;</span> 03
+* 00 <span>&#8594;</span> ("msg_00_01", s = 3) <span>&#8594;</span> 05 <span>&#8594;</span> ("msg_00_01", s = 2) <span>&#8594;</span> 07 <span>&#8594; ("msg_00_01", s = 1) <span>&#8594;</span> 06
