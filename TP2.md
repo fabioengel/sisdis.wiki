@@ -67,7 +67,7 @@ O nodo do cluster s = 1 apenas recebe a mensagem e realiza a entrega. Os nodos d
 
 Observa-se que todos os nodos do sistema recebem a mensagem "msg_00_01" e podem realizar a entrega.
 
-1. [Log de exemplo 2:](http://htmlpreview.github.io/?https://github.com/fabioengel/sisdis/blob/master/TP2/tests/tp2_test02.html) O segundo exemplo considera o mesmo cenário do exemplo anterior, porém, com o nodo 04 estando falho. Desta maneira, o nodo envia também no máximo Log N mensagens. Diferente do exemplo anterior, o nodo 05 recebe a mensagem ao invés do nodo 04 (falho). Isto é, o nodo 00 envia a mensagem para o primeiro nodo livre de falha do cluster. Veja:
+2. [Log de exemplo 2:](http://htmlpreview.github.io/?https://github.com/fabioengel/sisdis/blob/master/TP2/tests/tp2_test02.html) O segundo exemplo considera o mesmo cenário do exemplo anterior, porém, com o nodo 04 estando falho. Desta maneira, o nodo envia também no máximo Log N mensagens. Diferente do exemplo anterior, o nodo 05 recebe a mensagem ao invés do nodo 04 (falho). Isto é, o nodo 00 envia a mensagem para o primeiro nodo livre de falha do cluster. Veja:
 
 * 00 <span>&#8594;</span> ("msg_00_01", s = 1) <span>&#8594;</span> 01
 * 00 <span>&#8594;</span> ("msg_00_01", s = 2) <span>&#8594;</span> 02
@@ -80,3 +80,7 @@ Note que o nodo 05 não encaminha a mensagem para seu cluster s = 1, uma vez que
 * 00 <span>&#8594;</span> ("msg_00_01", s = 3) <span>&#8594;</span> 05 <span>&#8594;</span> ("msg_00_01", s = 2) <span>&#8594;</span> 07 <span>&#8594; ("msg_00_01", s = 1) <span>&#8594;</span> 06
 
 Veja que todos os nodos corretos recebem a mensagem e podem realizar a entrega (_deliver_).
+
+3. [Log de exemplo 2:](http://htmlpreview.github.io/?https://github.com/fabioengel/sisdis/blob/master/TP2/tests/tp2_test03.html)O terceiro exemplo apenas apresenta um número maior de eventos e duas atividades de broadcast. Desta vez, o emissor é o nodo 05. Com todos nodos do sistema corretos, o envio ocorre assim como o exemplo 1. Após Todos os nodos do cluster que contém os nodos 00, 01, 02 e 03 falharem, ocorre um novo envio de broadcast pelo nodo 05. Tendo conhecimento dos nodos corretos, o nodo 05 limita-se a enviar para os nodos 04 e 07. A mensagem para o cluster s = 3, portanto, não é transmitida. Sendo assim, apenas o nodo 07 retransmite a mensagem para o nodo 06. Veja:
+* 05 <span>&#8594;</span> ("msg_00_01", s = 1) <span>&#8594;</span> 04
+* 05 <span>&#8594;</span> ("msg_00_01", s = 2) <span>&#8594;</span> 07 <span>&#8594;</span> ("msg_00_01", s = 1) <span>&#8594;</span> 06
