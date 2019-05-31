@@ -61,5 +61,7 @@ O nodo do cluster s = 1 apenas recebe a mensagem e realiza a entrega. Os nodos d
 * Nodo 00 <span>&#8594;</span> ("msg_00_01", s = 1) <span>&#8594;</span> Nodo 01
 * Nodo 00 <span>&#8594;</span> ("msg_00_01", s = 2) <span>&#8594;</span> Nodo 02 <span>&#8594;</span> ("msg_00_01", s = 2) <span>&#8594;</span> Nodo 03
 * Nodo 00 <span>&#8594;</span> ("msg_00_01", s = 3) <span>&#8594;</span> Nodo 04 <span>&#8594;</span> ("msg_00_01", s = 2) <span>&#8594;</span> Nodo 05
-<span>&emsp;&emsp;</span>
+
+<span>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;</span> 
+<span>&#8594;</span> Nodo 06 <span>&#8594;</span> ("msg_00_01", s = 2) <span>&#8594;</span> Nodo 07
 
