@@ -62,8 +62,7 @@ O nodo do cluster s = 1 apenas recebe a mensagem e realiza a entrega. Os nodos d
 * 00 <span>&#8594;</span> ("msg_00_01", s = 2) <span>&#8594;</span> 02 <span>&#8594;</span> ("msg_00_01", s = 1) <span>&#8594;</span> 03
 * 00 <span>&#8594;</span> ("msg_00_01", s = 3) <span>&#8594;</span> 04 <span>&#8594;</span> ("msg_00_01", s = 1) <span>&#8594;</span> 05
 
-<span>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;</span> <span>&#8594;</span> ("msg_00_01", s = 2) <span>&#8594;</span> 06 <span>&#8594;</span>  
-<span>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;</span> 
+<span>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;</span> <span>&#8594;</span> ("msg_00_01", s = 2) <span>&#8594;</span> 06 <span>&#8594;
  ("msg_00_01", s = 1) <span>&#8594;</span> 07
 
 Observa-se que todos os nodos do sistema recebem a mensagem "msg_00_01" e podem realizar a entrega.
