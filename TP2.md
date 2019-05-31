@@ -28,3 +28,20 @@ O log da aplicação apresenta as seguintes informações:
 * Indicação de envio de broadcast.
 * Exibição de envios. Para cada envio é descrito: emissor, receptor e mensagem.
 * A mensagem possui o seguinte formato: "msg_" + <Id do nodo> + <Id da mensagem>.
+
+### Utilização
+
+Para utilizar o código deste trabalho, baixe os arquivos de [TP 2](https://github.com/fabioengel/sisdis/tree/master/TP2/src). O código fonte do arquivo principal pode ser visualizado por meio deste link: [tp2_sisdis.c](https://github.com/fabioengel/sisdis/blob/master/TP2/src/tp2_sisdis.c)
+
+Para executar o código utilize: 
+
+``make -f makefile``
+
+``./tp2_sisdis <número_de_nodos>``
+
+Os logs neste trabalho são apresentados no formato html. Para sua geração foi utilizada a ferramenta [aha](http://manpages.ubuntu.com/manpages/bionic/man1/aha.1.html). Após compilar o código utilize o seguinte comando para seu uso: 
+
+``./tp2_sisdis <numero_de_nodos> | aha > arquivo.html``.
+
+
+## Execuções
