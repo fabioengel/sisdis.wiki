@@ -16,3 +16,15 @@ A best-effort broadcas é caracterizada por três propriedades:
 O algoritmo de best-effort broadcast foi implementado sobre o TP2. Foram retiradas as exibições de informações referentes aos testes e mantido apenas informações sobre eventos e relatórios de eventos diagnosticados. A implementação seguiu a orientação fornecida pela professor da disciplina, reproduzida a seguir.
 
 > No algoritmo qualquer nodo pode ser a origem do broadcast. A origem envia (no máximo) logN mensagens, uma para o primeiro nodo sem falha de cada cluster. Nas mensagens o transmissor informa ao receptor qual o índice do seu cluster ("s"). Os nodos que recebem a mensagem estando no cluster de índice s=1 são folhas e não tem que retransmitir. Por outro lado, um nodo em um cluster de índice s>1 transmite s-1 mensagens, para o primeiro nodo sem falha de seus clusters 1, 2,..., s-1.
+
+### Log
+O log da aplicação apresenta as seguintes informações:
+* Quantidade de nodos, tempo de execução e intervalo de testes.
+* Agendamento de eventos a serem realizados;
+* Agendamento de envios em broadcast por parte dos nodos;
+* Informação sobre a inicialização dos nodos;
+* Informações sobre novos eventos;
+* Relatório de diagnóstico sempre que um evento é diagnosticados por todos os nodos.
+* Indicação de envio de broadcast.
+* Exibição de envios. Para cada envio é descrito: emissor, receptor e mensagem.
+* A mensagem possui o seguinte formato: "msg_" + <Id do nodo> + <Id da mensagem>.
