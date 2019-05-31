@@ -1,1 +1,15 @@
-TP2
+# Trabalho Prático 2
+
+O trabalho prático 2 (TP2) consiste na implementação do algoritmo de best-effort broadcast sobre o VCube no ambiente de simulação SMPL.
+
+## Best-effort broadcast
+Abstrações de comunicação por broadcast são utilizadas para disseminação de informação entre um conjunto de processos. Os tipos destas abstrações diferem-se de acordo com o nível de confiabilidade da disseminação da informação. Este trabalho possui como particular interesse, a abstração best-effort broadcast. A best-effort broadcast garante que todo processo correto entregue (deliver) o mesmo conjunto de mensagem se o emissor estiver correto.
+
+O custo em garantir a confiabilidade é apenas do processo emissor. Os processos restantes não precisam se preocupar em garantir a confiabilidade das mensagens recebidas. Por outro lado, nenhum garantia é feita no caso do emissor falhar. 
+
+A best-effort broadcas é caracterizada por três propriedades:
+* Validity - Se p<sub>i</sub> e p<sub>j</sub> são processos corretos, então uma mensagem transmitida por broadcast por p<sub>i</sub> é entregue por p<sub>j</sub>.
+* No duplication - Uma mensagem qualquer não é entregue mais de uma vez.
+* No creation - Toda mensagem que é entregue foi efetivamente transmitida por broadcast. Em outras palavras, Não há mensagens espúrias.
+
+ No algoritmo qualquer nodo pode ser a origem do broadcast. A origem envia (no máximo) logN mensagens, uma para o primeiro nodo sem falha de cada cluster. Nas mensagens o transmissor informa ao receptor qual o índice do seu cluster ("s"). Os nodos que recebem a mensagem estando no cluster de índice s=1 são folhas e não tem que retransmitir. Por outro lado, um nodo em um cluster de índice s>1 transmite s-1 mensagens, para o primeiro nodo sem falha de seus clusters 1, 2,..., s-1.
